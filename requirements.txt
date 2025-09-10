@@ -1,0 +1,5 @@
+nltk
+scikit-learn
+fuzzywuzzy
+python-Levenshtein
+streamlit
